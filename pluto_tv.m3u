@@ -1961,10 +1961,10 @@ https://jmp2.uk/6ad9ddd83c78e938a8e73645
 #EXTINF:-1 tvg-id="695fd9f0b7aaee65cc031463" tvg-logo="https://images.pluto.tv/channels/695fd9f0b7aaee65cc031463/colorLogoPNG_1794561074054.png" group-title="Nuevo en Pluto TV" tvg-chno="20",Slam Dunk
 https://jmp2.uk/695fd9f0b7aaee65cc031463
 
-#EXTINF:-1 tvg-id="650af01da1217e00091a90ce" tvg-logo="https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png" group-title="" tvg-chno="30",Doctor Who Christmas
+#EXTINF:-1 tvg-id="650af01da1217e00091a90ce" tvg-logo="https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png" group-title="Navidad" tvg-chno="30",Doctor Who Christmas
 https://jmp2.uk/650af01da1217e00091a90ce
 
-#EXTINF:-1 tvg-id="5f984b18dfe75800070e8645" tvg-logo="https://images.pluto.tv/channels/5f984b18dfe75800070e8645/colorLogoPNG.png" group-title="" tvg-chno="31",Pluto TV Cine Navideño
+#EXTINF:-1 tvg-id="5f984b18dfe75800070e8645" tvg-logo="https://images.pluto.tv/channels/5f984b18dfe75800070e8645/colorLogoPNG.png" group-title="Navidad" tvg-chno="31",Pluto TV Cine Navideño
 https://jmp2.uk/5f984b18dfe75800070e8645
 
 #EXTINF:-1 tvg-id="6aacfeef90639e3b19441c57" tvg-logo="https://images.pluto.tv/channels/6aacfeef90639e3b19441c57/colorLogoPNG_1794574400602.png" group-title="Pódcasts" tvg-chno="60",Chico de revista
@@ -4394,7 +4394,7 @@ https://jmp2.uk/699f405a0c8827936bd287bf
 #EXTINF:-1 tvg-id="609059dc63be6e0007b4eca6" tvg-logo="https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png" group-title="Películas" tvg-chno="87",Pluto TV Cine Clásico
 https://jmp2.uk/609059dc63be6e0007b4eca6
 
-#EXTINF:-1 tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5dd6ddb30a1d8a000908ed4c/colorLogoPNG_1795537730894.png" group-title="Películas" tvg-chno="90",Pluto TV Cine Familia
+#EXTINF:-1 tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5dd6ddb30a1d8a000908ed4c/colorLogoPNG_1796668773623.png" group-title="Películas" tvg-chno="90",Pluto TV Cine Familia
 https://jmp2.uk/5dd6ddb30a1d8a000908ed4c
 
 #EXTINF:-1 tvg-id="5dd6ed41526c77000941411c" tvg-logo="https://images.pluto.tv/channels/5dd6ed41526c77000941411c/colorLogoPNG_1794848931881.png" group-title="Películas" tvg-chno="91",Pluto TV Cine Navidad
@@ -8813,7 +8813,7 @@ https://jmp2.uk/699f405a0c8827936bd287bf
 #EXTINF:-1 tvg-id="609059dc63be6e0007b4eca6" tvg-logo="https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png" group-title="Películas" tvg-chno="87",Pluto TV Cine Clásico
 https://jmp2.uk/609059dc63be6e0007b4eca6
 
-#EXTINF:-1 tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5dd6ddb30a1d8a000908ed4c/colorLogoPNG_1795537730894.png" group-title="Películas" tvg-chno="90",Pluto TV Cine Familia
+#EXTINF:-1 tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5dd6ddb30a1d8a000908ed4c/colorLogoPNG_1796668773623.png" group-title="Películas" tvg-chno="90",Pluto TV Cine Familia
 https://jmp2.uk/5dd6ddb30a1d8a000908ed4c
 
 #EXTINF:-1 tvg-id="5dd6ed41526c77000941411c" tvg-logo="https://images.pluto.tv/channels/5dd6ed41526c77000941411c/colorLogoPNG_1794848931881.png" group-title="Películas" tvg-chno="91",Pluto TV Cine Navidad
