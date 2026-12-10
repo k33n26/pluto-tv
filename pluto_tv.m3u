@@ -3860,7 +3860,7 @@ https://jmp2.uk/6a7cb5950c9f5239c2168f10
 #EXTINF:-1 tvg-id="6a7cb568611342bebf046a90" tvg-logo="https://images.pluto.tv/channels/6a7cb568611342bebf046a90/colorLogoPNG_1792532112145.png" group-title="Boas Festas" tvg-chno="97",Pluto TV Espírito de Natal
 https://jmp2.uk/6a7cb568611342bebf046a90
 
-#EXTINF:-1 tvg-id="68d193184251718916945fb7" tvg-logo="https://images.pluto.tv/channels/68d193184251718916945fb7/colorLogoPNG_1761672326841.png" group-title="Boas Festas" tvg-chno="99",Tempero de Fim de Ano
+#EXTINF:-1 tvg-id="68d193184251718916945fb7" tvg-logo="https://images.pluto.tv/channels/68d193184251718916945fb7/colorLogoPNG_1796836826574.png" group-title="Boas Festas" tvg-chno="99",Tempero de Fim de Ano
 https://jmp2.uk/68d193184251718916945fb7
 
 #EXTINF:-1 tvg-id="6474ab5cdc7a760008745008" tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png" group-title="Séries" tvg-chno="102",Pluto TV Séries Criminais
@@ -7202,6 +7202,9 @@ https://jmp2.uk/6825eeeeb19ce6d4a34ebb2a
 #EXTINF:-1 tvg-id="63e389dcc111bc0008ee5b8c" tvg-logo="https://images.pluto.tv/channels/63e389dcc111bc0008ee5b8c/colorLogoPNG.png" group-title="Sitcoms" tvg-chno="963",Cheers
 https://jmp2.uk/63e389dcc111bc0008ee5b8c
 
+#EXTINF:-1 tvg-id="686faf533ffa5e0c912688e7" tvg-logo="https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoPNG_1762169254016.png" group-title="Sport" tvg-chno="1",Pluto TV Handboll Live
+https://jmp2.uk/686faf533ffa5e0c912688e7
+
 #EXTINF:-1 tvg-id="6a2aa82917383c21607ca6ea" tvg-logo="https://images.pluto.tv/channels/6a2aa82917383c21607ca6ea/colorLogoPNG_1796054068840.png" group-title="Sitcoms" tvg-chno="2",Just Shoot Me
 https://jmp2.uk/6a2aa82917383c21607ca6ea
 
@@ -7318,9 +7321,6 @@ https://jmp2.uk/664f13aff9992200084a3532
 
 #EXTINF:-1 tvg-id="62cd74e38f6f0d000798cd93" tvg-logo="https://images.pluto.tv/channels/62cd74e38f6f0d000798cd93/colorLogoPNG_1746816954969.png" group-title="Sport" tvg-chno="101",Pluto TV Sport
 https://jmp2.uk/62cd74e38f6f0d000798cd93
-
-#EXTINF:-1 tvg-id="686faf533ffa5e0c912688e7" tvg-logo="https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoPNG_1762169254016.png" group-title="Sport" tvg-chno="103",Pluto TV Handboll Live
-https://jmp2.uk/686faf533ffa5e0c912688e7
 
 #EXTINF:-1 tvg-id="68dfa3e2cc3c6cd904052c41" tvg-logo="https://images.pluto.tv/channels/68dfa3e2cc3c6cd904052c41/colorLogoPNG_1761838923264.png" group-title="Sport" tvg-chno="104",Pluto TV Handboll Highlights
 https://jmp2.uk/68dfa3e2cc3c6cd904052c41
@@ -7931,8 +7931,8 @@ https://jmp2.uk/6391df52d146a40007c265f3
 #EXTINF:-1 tvg-id="6525426e81f942000833d131" tvg-logo="https://images.pluto.tv/channels/6525426e81f942000833d131/colorLogoPNG.png" group-title="Jul på Pluto TV" tvg-chno="2",Andersens Julehemmelighed
 https://jmp2.uk/6525426e81f942000833d131
 
-#EXTINF:-1 tvg-id="69256bd7db5cc2f81d8a1a08" tvg-logo="https://images.pluto.tv/channels/69256bd7db5cc2f81d8a1a08/colorLogoPNG_1764256965972.png" group-title="Jul på Pluto TV" tvg-chno="3",Til julefrokost hos r8Dio
-https://jmp2.uk/69256bd7db5cc2f81d8a1a08
+#EXTINF:-1 tvg-id="6b084f0bed0903c8f722422c" tvg-logo="https://images.pluto.tv/channels/6b084f0bed0903c8f722422c/colorLogoPNG_1796209515556.png" group-title="Nyt på Pluto TV" tvg-chno="3",Over Atlanten
+https://jmp2.uk/6b084f0bed0903c8f722422c
 
 #EXTINF:-1 tvg-id="6afc5b61a4021a92c752e250" tvg-logo="https://images.pluto.tv/channels/6afc5b61a4021a92c752e250/colorLogoPNG_1796732655956.png" group-title="Nyt på Pluto TV" tvg-chno="4",The Bold and the Beautiful
 https://jmp2.uk/6afc5b61a4021a92c752e250
@@ -7960,6 +7960,9 @@ https://jmp2.uk/63e3b25bc111bc0008ef4b94
 
 #EXTINF:-1 tvg-id="62bed8cc511d4b00070eaecb" tvg-logo="https://images.pluto.tv/channels/62bed8cc511d4b00070eaecb/colorLogoPNG.png" group-title="Jul på Pluto TV" tvg-chno="22",Masterchef Jul
 https://jmp2.uk/62bed8cc511d4b00070eaecb
+
+#EXTINF:-1 tvg-id="69256bd7db5cc2f81d8a1a08" tvg-logo="https://images.pluto.tv/channels/69256bd7db5cc2f81d8a1a08/colorLogoPNG_1764256965972.png" group-title="Dansk reality & underholdning" tvg-chno="51",Til julefrokost hos r8Dio
+https://jmp2.uk/69256bd7db5cc2f81d8a1a08
 
 #EXTINF:-1 tvg-id="62790dc1c733e8000733ba4d" tvg-logo="https://images.pluto.tv/channels/62790dc1c733e8000733ba4d/colorLogoPNG.png" group-title="Dansk reality & underholdning" tvg-chno="52",Pixel.tv
 https://jmp2.uk/62790dc1c733e8000733ba4d
@@ -8441,11 +8444,11 @@ https://jmp2.uk/6915e0eda570568f53435398
 #EXTINF:-1 tvg-id="627254d6ba35210007e5d4ca" tvg-logo="https://images.pluto.tv/channels/627254d6ba35210007e5d4ca/colorLogoPNG.png" group-title="Mad & livsstil" tvg-chno="565",Project Runway
 https://jmp2.uk/627254d6ba35210007e5d4ca
 
-#EXTINF:-1 tvg-id="6a329b4aff3691f8e69cc74f" tvg-logo="https://images.pluto.tv/channels/6a329b4aff3691f8e69cc74f/colorLogoPNG_1782465052673.png" group-title="Mad & livsstil" tvg-chno="566",The Bob Ross Channel
-https://jmp2.uk/6a329b4aff3691f8e69cc74f
-
 #EXTINF:-1 tvg-id="682b385876963fba9abf0f26" tvg-logo="https://images.pluto.tv/channels/682b385876963fba9abf0f26/colorLogoPNG_1747663110321.png" group-title="Mad & livsstil" tvg-chno="566",Iron Chef
 https://jmp2.uk/682b385876963fba9abf0f26
+
+#EXTINF:-1 tvg-id="6a329b4aff3691f8e69cc74f" tvg-logo="https://images.pluto.tv/channels/6a329b4aff3691f8e69cc74f/colorLogoPNG_1782465052673.png" group-title="Mad & livsstil" tvg-chno="566",The Bob Ross Channel
+https://jmp2.uk/6a329b4aff3691f8e69cc74f
 
 #EXTINF:-1 tvg-id="61c194ff6f23a7000780073a" tvg-logo="https://images.pluto.tv/channels/61c194ff6f23a7000780073a/colorLogoPNG.png" group-title="Mad & livsstil" tvg-chno="569",Hell's Kitchen
 https://jmp2.uk/61c194ff6f23a7000780073a
