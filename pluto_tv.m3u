@@ -86,11 +86,11 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
-https://jmp2.uk/63335df531a7590007c226b9
-
 #EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
 https://jmp2.uk/5c665db3e6c01b72c4977bc2
+
+#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
+https://jmp2.uk/63335df531a7590007c226b9
 
 #EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Season's Greetings" tvg-chno="252",Pluto TV Mistletoe
 https://jmp2.uk/5d9ccd538661290009ecbdb7
@@ -407,6 +407,9 @@ https://jmp2.uk/6a4bf0a89ad0c6d75edc026b
 #EXTINF:-1 tvg-id="5f4d83e0a382c00007bc02e7" tvg-logo="https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png" group-title="Drama" tvg-chno="1150",Beverly Hills 90210
 https://jmp2.uk/5f4d83e0a382c00007bc02e7
 
+#EXTINF:-1 tvg-id="6aeb69ece2d1f544c5f08906" tvg-logo="https://images.pluto.tv/channels/6aeb69ece2d1f544c5f08906/colorLogoPNG_1796832920964.png" group-title="Drama" tvg-chno="1155",Highway to Heaven
+https://jmp2.uk/6aeb69ece2d1f544c5f08906
+
 #EXTINF:-1 tvg-id="61f07513227feb00073ee6bc" tvg-logo="https://images.pluto.tv/channels/61f07513227feb00073ee6bc/colorLogoPNG.png" group-title="Drama" tvg-chno="1160",Heartland
 https://jmp2.uk/61f07513227feb00073ee6bc
 
@@ -440,6 +443,9 @@ https://jmp2.uk/6aab1ec6f2eaa8924745678e
 #EXTINF:-1 tvg-id="6176f39e709f160007ec61c3" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="True Crime" tvg-chno="1265",48 Hours
 https://jmp2.uk/6176f39e709f160007ec61c3
 
+#EXTINF:-1 tvg-id="6aeb65de887970b5077e2196" tvg-logo="https://images.pluto.tv/channels/6aeb65de887970b5077e2196/colorLogoPNG_1796747117286.png" group-title="True Crime" tvg-chno="1267",FBI Files
+https://jmp2.uk/6aeb65de887970b5077e2196
+
 #EXTINF:-1 tvg-id="6ad79f775db95e3dac2ae44c" tvg-logo="https://images.pluto.tv/channels/6ad79f775db95e3dac2ae44c/colorLogoPNG_1793381685424.png" group-title="True Crime" tvg-chno="1270",Crime Scenes
 https://jmp2.uk/6ad79f775db95e3dac2ae44c
 
@@ -448,6 +454,9 @@ https://jmp2.uk/65492fc7056b9700088560b5
 
 #EXTINF:-1 tvg-id="68bb164fb3900870ec368759" tvg-logo="https://images.pluto.tv/channels/68bb164fb3900870ec368759/colorLogoPNG_1785342013286.png" group-title="True Crime" tvg-chno="1280",Living With Evil
 https://jmp2.uk/68bb164fb3900870ec368759
+
+#EXTINF:-1 tvg-id="6aeb66ec8b949dfc56d2e574" tvg-logo="https://images.pluto.tv/channels/6aeb66ec8b949dfc56d2e574/colorLogoPNG_1796747328725.png" group-title="True Crime" tvg-chno="1283",World’s Most Evil Killers
+https://jmp2.uk/6aeb66ec8b949dfc56d2e574
 
 #EXTINF:-1 tvg-id="5b4e96a0423e067bd6df6901" tvg-logo="https://images.pluto.tv/channels/5b4e96a0423e067bd6df6901/colorLogoPNG.png" group-title="True Crime" tvg-chno="1285",Unsolved Mysteries
 https://jmp2.uk/5b4e96a0423e067bd6df6901
@@ -520,6 +529,12 @@ https://jmp2.uk/686c2677ed17cf4c900a496d
 
 #EXTINF:-1 tvg-id="5cabdf1437b88b26947346b2" tvg-logo="https://images.pluto.tv/channels/5cabdf1437b88b26947346b2/colorLogoPNG.png" group-title="Reality" tvg-chno="1490",Pluto TV Backcountry
 https://jmp2.uk/5cabdf1437b88b26947346b2
+
+#EXTINF:-1 tvg-id="6aeb6861a0c7adad77b5fa63" tvg-logo="https://images.pluto.tv/channels/6aeb6861a0c7adad77b5fa63/colorLogoPNG_1796832766052.png" group-title="Reality" tvg-chno="1492",Untold Stories of the ER
+https://jmp2.uk/6aeb6861a0c7adad77b5fa63
+
+#EXTINF:-1 tvg-id="6aeb692ff2095818bac4db50" tvg-logo="https://images.pluto.tv/channels/6aeb692ff2095818bac4db50/colorLogoPNG_1796660521353.png" group-title="Reality" tvg-chno="1493",Dr. G: Medical Examiner
+https://jmp2.uk/6aeb692ff2095818bac4db50
 
 #EXTINF:-1 tvg-id="6ad7a6a1e341f17f18909399" tvg-logo="https://images.pluto.tv/channels/6ad7a6a1e341f17f18909399/colorLogoPNG_1793383014828.png" group-title="Reality" tvg-chno="1495",Survive or Die
 https://jmp2.uk/6ad7a6a1e341f17f18909399
@@ -824,6 +839,9 @@ https://jmp2.uk/6792c30abc03978b9b8bb832
 #EXTINF:-1 tvg-id="5e66968a70f34c0007d050be" tvg-logo="https://images.pluto.tv/channels/5e66968a70f34c0007d050be/colorLogoPNG.png" group-title="Sports" tvg-chno="2810",MLB
 https://jmp2.uk/5e66968a70f34c0007d050be
 
+#EXTINF:-1 tvg-id="6a9741eb6d62a56d3b0df487" tvg-logo="https://images.pluto.tv/channels/6a9741eb6d62a56d3b0df487/colorLogoPNG_1790612374502.png" group-title="Sports" tvg-chno="2812",FLS: Free Live Sports
+https://jmp2.uk/6a9741eb6d62a56d3b0df487
+
 #EXTINF:-1 tvg-id="5de94dacb394a300099fa22a" tvg-logo="https://images.pluto.tv/channels/5de94dacb394a300099fa22a/colorLogoPNG.png" group-title="Sports" tvg-chno="2820",PGA TOUR
 https://jmp2.uk/5de94dacb394a300099fa22a
 
@@ -932,11 +950,11 @@ https://jmp2.uk/5d51e791b7dba3b2ae990ab2
 #EXTINF:-1 tvg-id="66df8aa7abec540008ca8cb6" tvg-logo="https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3330",Homeful
 https://jmp2.uk/66df8aa7abec540008ca8cb6
 
-#EXTINF:-1 tvg-id="66e0b265dd2d690008c5496b" tvg-logo="https://images.pluto.tv/channels/66e0b265dd2d690008c5496b/colorLogoPNG_1793200524996.png" group-title="Season's Greetings" tvg-chno="3340",Places & Spaces
-https://jmp2.uk/66e0b265dd2d690008c5496b
-
 #EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Home + Food" tvg-chno="3340",Beach Day
 https://jmp2.uk/68bb162bb3900870ec364cbe
+
+#EXTINF:-1 tvg-id="66e0b265dd2d690008c5496b" tvg-logo="https://images.pluto.tv/channels/66e0b265dd2d690008c5496b/colorLogoPNG_1793200524996.png" group-title="Season's Greetings" tvg-chno="3340",Places & Spaces
+https://jmp2.uk/66e0b265dd2d690008c5496b
 
 #EXTINF:-1 tvg-id="656542ae4261ca00082154a8" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3360",Ultimate Builds
 https://jmp2.uk/656542ae4261ca00082154a8
