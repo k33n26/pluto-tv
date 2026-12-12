@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="6ad12ef43c78e938a8b344a1" tvg-logo="https://images.pluto.tv/channels/6ad12ef43c78e938a8b344a1/colorLogoPNG_1796747587819.png" group-title="Sports" tvg-chno="1",UFC 335
+https://jmp2.uk/6ad12ef43c78e938a8b344a1
+
 #EXTINF:-1 tvg-id="673247127d5da5000817b4d6" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="Movies" tvg-chno="5",Pluto TV Trending Now
 https://jmp2.uk/673247127d5da5000817b4d6
 
@@ -86,11 +89,11 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
-https://jmp2.uk/5c665db3e6c01b72c4977bc2
-
 #EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
 https://jmp2.uk/63335df531a7590007c226b9
+
+#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
+https://jmp2.uk/5c665db3e6c01b72c4977bc2
 
 #EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Season's Greetings" tvg-chno="252",Pluto TV Mistletoe
 https://jmp2.uk/5d9ccd538661290009ecbdb7
@@ -950,11 +953,11 @@ https://jmp2.uk/5d51e791b7dba3b2ae990ab2
 #EXTINF:-1 tvg-id="66df8aa7abec540008ca8cb6" tvg-logo="https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3330",Homeful
 https://jmp2.uk/66df8aa7abec540008ca8cb6
 
-#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Home + Food" tvg-chno="3340",Beach Day
-https://jmp2.uk/68bb162bb3900870ec364cbe
-
 #EXTINF:-1 tvg-id="66e0b265dd2d690008c5496b" tvg-logo="https://images.pluto.tv/channels/66e0b265dd2d690008c5496b/colorLogoPNG_1793200524996.png" group-title="Season's Greetings" tvg-chno="3340",Places & Spaces
 https://jmp2.uk/66e0b265dd2d690008c5496b
+
+#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Home + Food" tvg-chno="3340",Beach Day
+https://jmp2.uk/68bb162bb3900870ec364cbe
 
 #EXTINF:-1 tvg-id="656542ae4261ca00082154a8" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3360",Ultimate Builds
 https://jmp2.uk/656542ae4261ca00082154a8
