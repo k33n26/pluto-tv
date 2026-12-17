@@ -86,11 +86,11 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
-https://jmp2.uk/5c665db3e6c01b72c4977bc2
-
 #EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
 https://jmp2.uk/63335df531a7590007c226b9
+
+#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
+https://jmp2.uk/5c665db3e6c01b72c4977bc2
 
 #EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Season's Greetings" tvg-chno="252",Pluto TV Mistletoe
 https://jmp2.uk/5d9ccd538661290009ecbdb7
@@ -383,11 +383,17 @@ https://jmp2.uk/654933e253fc970008390114
 #EXTINF:-1 tvg-id="62fa8176b9884200074ef5ae" tvg-logo="https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png" group-title="Drama" tvg-chno="1060",The Walking Dead Universe
 https://jmp2.uk/62fa8176b9884200074ef5ae
 
+#EXTINF:-1 tvg-id="6afc7b4b5db95e3dace4712e" tvg-logo="https://images.pluto.tv/channels/6afc7b4b5db95e3dace4712e/colorLogoPNG_1796315885737.png" group-title="Drama" tvg-chno="1072",Weeds & Nurse Jackie
+https://jmp2.uk/6afc7b4b5db95e3dace4712e
+
 #EXTINF:-1 tvg-id="6ad7a57b1190f084ae117fe7" tvg-logo="https://images.pluto.tv/channels/6ad7a57b1190f084ae117fe7/colorLogoPNG_1793384293783.png" group-title="Drama" tvg-chno="1076",Nip/Tuck
 https://jmp2.uk/6ad7a57b1190f084ae117fe7
 
 #EXTINF:-1 tvg-id="5cbf6a868a1bce4a3d52a5e9" tvg-logo="https://images.pluto.tv/channels/5cbf6a868a1bce4a3d52a5e9/colorLogoPNG.png" group-title="Drama" tvg-chno="1080",Midsomer Murders
 https://jmp2.uk/5cbf6a868a1bce4a3d52a5e9
+
+#EXTINF:-1 tvg-id="6afb3e44365deb3f0203e1f2" tvg-logo="https://images.pluto.tv/channels/6afb3e44365deb3f0203e1f2/colorLogoPNG_1797271693205.png" group-title="Drama" tvg-chno="1085",Murdoch Mysteries
+https://jmp2.uk/6afb3e44365deb3f0203e1f2
 
 #EXTINF:-1 tvg-id="60f5d389985a0c0007357304" tvg-logo="https://images.pluto.tv/channels/60f5d389985a0c0007357304/colorLogoPNG_1786980983531.png" group-title="Drama" tvg-chno="1090",BritBox Mysteries
 https://jmp2.uk/60f5d389985a0c0007357304
