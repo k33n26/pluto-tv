@@ -86,7 +86,7 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
+#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1797579118545.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
 https://jmp2.uk/63335df531a7590007c226b9
 
 #EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
@@ -3386,14 +3386,17 @@ https://jmp2.uk/5dc29179c928a600093a7747
 #EXTINF:-1 tvg-id="5be1c0d81843b56328bc3fba" tvg-logo="https://images.pluto.tv/channels/5be1c0d81843b56328bc3fba/colorLogoPNG.png" group-title="Frohe Weihnachten!" tvg-chno="103",Pluto TV Fireplace
 https://jmp2.uk/5be1c0d81843b56328bc3fba
 
-#EXTINF:-1 tvg-id="66c6fb43489bab0008b6f7cd" tvg-logo="https://images.pluto.tv/channels/66c6fb43489bab0008b6f7cd/colorLogoPNG.png" group-title="Crime & True Crime" tvg-chno="109",Scorpion
+#EXTINF:-1 tvg-id="66c6fb43489bab0008b6f7cd" tvg-logo="https://images.pluto.tv/channels/66c6fb43489bab0008b6f7cd/colorLogoPNG.png" group-title="Crime & True Crime" tvg-chno="108",Scorpion
 https://jmp2.uk/66c6fb43489bab0008b6f7cd
 
-#EXTINF:-1 tvg-id="69f0802b40ffd5e0717dd952" tvg-logo="https://images.pluto.tv/channels/69f0802b40ffd5e0717dd952/colorLogoPNG_1785145798565.png" group-title="Crime & True Crime" tvg-chno="110",Kommissar Rex
+#EXTINF:-1 tvg-id="69f0802b40ffd5e0717dd952" tvg-logo="https://images.pluto.tv/channels/69f0802b40ffd5e0717dd952/colorLogoPNG_1785145798565.png" group-title="Crime & True Crime" tvg-chno="109",Kommissar Rex
 https://jmp2.uk/69f0802b40ffd5e0717dd952
 
-#EXTINF:-1 tvg-id="6a7066ff2cfd341eb5f95300" tvg-logo="https://images.pluto.tv/channels/6a7066ff2cfd341eb5f95300/colorLogoPNG_1785751652415.png" group-title="Crime & True Crime" tvg-chno="111",Cagney & Lacey
+#EXTINF:-1 tvg-id="6a7066ff2cfd341eb5f95300" tvg-logo="https://images.pluto.tv/channels/6a7066ff2cfd341eb5f95300/colorLogoPNG_1785751652415.png" group-title="Crime & True Crime" tvg-chno="110",Cagney & Lacey
 https://jmp2.uk/6a7066ff2cfd341eb5f95300
+
+#EXTINF:-1 tvg-id="6a0c2206a7b5a6c5604f7f9d" tvg-logo="https://images.pluto.tv/channels/6a0c2206a7b5a6c5604f7f9d/colorLogoPNG_1792766972957.png" group-title="Crime & True Crime" tvg-chno="111",Die Straßen von San Francisco
+https://jmp2.uk/6a0c2206a7b5a6c5604f7f9d
 
 #EXTINF:-1 tvg-id="64eddce19001910008df22b8" tvg-logo="https://images.pluto.tv/channels/64eddce19001910008df22b8/colorLogoPNG.png" group-title="Crime & True Crime" tvg-chno="112",F.B.I. Files
 https://jmp2.uk/64eddce19001910008df22b8
