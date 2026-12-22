@@ -86,7 +86,7 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1797579118545.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
+#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1797962086987.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
 https://jmp2.uk/63335df531a7590007c226b9
 
 #EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
@@ -1976,9 +1976,6 @@ https://jmp2.uk/60c343007bcabe0007242aa6
 #EXTINF:-1 tvg-id="68d566603d3a9580eb461251" tvg-logo="https://images.pluto.tv/channels/68d566603d3a9580eb461251/colorLogoPNG_1762199133146.png" group-title="Cine" tvg-chno="11",Paramount Network de Pluto TV
 https://jmp2.uk/68d566603d3a9580eb461251
 
-#EXTINF:-1 tvg-id="69f8b5e9c2b638404fe8f818" tvg-logo="https://images.pluto.tv/channels/69f8b5e9c2b638404fe8f818/colorLogoPNG_1797002677613.png" group-title="Nuevo en Pluto TV" tvg-chno="17",El último tema
-https://jmp2.uk/69f8b5e9c2b638404fe8f818
-
 #EXTINF:-1 tvg-id="6ad9dde3e6621e77d3ec9527" tvg-logo="https://images.pluto.tv/channels/6ad9dde3e6621e77d3ec9527/colorLogoPNG_1796139552077.png" group-title="Nuevo en Pluto TV" tvg-chno="18",Sobreviví
 https://jmp2.uk/6ad9dde3e6621e77d3ec9527
 
@@ -2294,11 +2291,11 @@ https://jmp2.uk/6a31544f2c1c785c1138dbb1
 #EXTINF:-1 tvg-id="68779a09c691b3f0964127c6" tvg-logo="https://images.pluto.tv/channels/68779a09c691b3f0964127c6/colorLogoPNG_1760381113655.png" group-title="Infantil" tvg-chno="365",Heidi
 https://jmp2.uk/68779a09c691b3f0964127c6
 
-#EXTINF:-1 tvg-id="610c09219fc0430007a3fce6" tvg-logo="https://images.pluto.tv/channels/610c09219fc0430007a3fce6/colorLogoPNG.png" group-title="Infantil" tvg-chno="366",Rugrats
-https://jmp2.uk/610c09219fc0430007a3fce6
-
 #EXTINF:-1 tvg-id="61373f1a12dd9f00077dcd6f" tvg-logo="https://images.pluto.tv/channels/61373f1a12dd9f00077dcd6f/colorLogoPNG.png" group-title="Infantil" tvg-chno="366",Las Tortugas Ninja
 https://jmp2.uk/61373f1a12dd9f00077dcd6f
+
+#EXTINF:-1 tvg-id="610c09219fc0430007a3fce6" tvg-logo="https://images.pluto.tv/channels/610c09219fc0430007a3fce6/colorLogoPNG.png" group-title="Infantil" tvg-chno="366",Rugrats
+https://jmp2.uk/610c09219fc0430007a3fce6
 
 #EXTINF:-1 tvg-id="62568a94ed1f380007b0211f" tvg-logo="https://images.pluto.tv/channels/62568a94ed1f380007b0211f/colorLogoPNG.png" group-title="Infantil" tvg-chno="368",Winx Club
 https://jmp2.uk/62568a94ed1f380007b0211f
@@ -2420,11 +2417,11 @@ https://jmp2.uk/66c45c0de7f5e80008b82005
 #EXTINF:-1 tvg-id="6231ede1be5b460007f91bc1" tvg-logo="https://images.pluto.tv/channels/6231ede1be5b460007f91bc1/colorLogoPNG.png" group-title="Noticias" tvg-chno="480",CBS News 24/7
 https://jmp2.uk/6231ede1be5b460007f91bc1
 
-#EXTINF:-1 tvg-id="5f1acc3e061597000768d4ea" tvg-logo="https://images.pluto.tv/channels/5f1acc3e061597000768d4ea/colorLogoPNG_1796894184409.png" group-title="Ciencia Ficción" tvg-chno="507",Andrómeda
-https://jmp2.uk/5f1acc3e061597000768d4ea
-
 #EXTINF:-1 tvg-id="5f1acc91cc9e1b000711ff21" tvg-logo="https://images.pluto.tv/channels/5f1acc91cc9e1b000711ff21/colorLogoPNG_1797412462998.png" group-title="Ciencia Ficción" tvg-chno="507",Mutante X
 https://jmp2.uk/5f1acc91cc9e1b000711ff21
+
+#EXTINF:-1 tvg-id="5f1acc3e061597000768d4ea" tvg-logo="https://images.pluto.tv/channels/5f1acc3e061597000768d4ea/colorLogoPNG_1796894184409.png" group-title="Ciencia Ficción" tvg-chno="507",Andrómeda
+https://jmp2.uk/5f1acc3e061597000768d4ea
 
 #EXTINF:-1 tvg-id="65dded9a0d456100081417ae" tvg-logo="https://images.pluto.tv/channels/65dded9a0d456100081417ae/colorLogoPNG.png" group-title="Series" tvg-chno="508",Primeval
 https://jmp2.uk/65dded9a0d456100081417ae
