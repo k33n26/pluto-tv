@@ -3272,11 +3272,11 @@ https://jmp2.uk/66337ea1307fa300082c28a0
 #EXTINF:-1 tvg-id="6a6a02dc05520fcba93df783" tvg-logo="https://images.pluto.tv/channels/6a6a02dc05520fcba93df783/colorLogoPNG_1785333546555.png" group-title="Live Sports & Sport" tvg-chno="21",NFL Channel
 https://jmp2.uk/6a6a02dc05520fcba93df783
 
-#EXTINF:-1 tvg-id="64c109735dc1660008a4a2dc" tvg-logo="https://images.pluto.tv/channels/64c109735dc1660008a4a2dc/colorLogoPNG.png" group-title="Live Sports & Sport" tvg-chno="22",Top Gear
-https://jmp2.uk/64c109735dc1660008a4a2dc
-
 #EXTINF:-1 tvg-id="6866525c8a412a0e95c438b4" tvg-logo="https://images.pluto.tv/channels/6866525c8a412a0e95c438b4/colorLogoPNG_1753770799796.png" group-title="Live Sports & Sport" tvg-chno="22",Dyn Sport Mix
 https://jmp2.uk/6866525c8a412a0e95c438b4
+
+#EXTINF:-1 tvg-id="64c109735dc1660008a4a2dc" tvg-logo="https://images.pluto.tv/channels/64c109735dc1660008a4a2dc/colorLogoPNG.png" group-title="Live Sports & Sport" tvg-chno="22",Top Gear
+https://jmp2.uk/64c109735dc1660008a4a2dc
 
 #EXTINF:-1 tvg-id="64afe50c5dc16600087f3227" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="Live Sports & Sport" tvg-chno="24",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/64afe50c5dc16600087f3227
@@ -3335,11 +3335,11 @@ https://jmp2.uk/646b150a15939400089e2702
 #EXTINF:-1 tvg-id="686cff3224918d4300fa542b" tvg-logo="https://images.pluto.tv/channels/686cff3224918d4300fa542b/colorLogoPNG_1753976762248.png" group-title="Sitcoms + Comedy" tvg-chno="79",Stromberg
 https://jmp2.uk/686cff3224918d4300fa542b
 
-#EXTINF:-1 tvg-id="6ad9ddefad2a7ff10b4e72c8" tvg-logo="https://images.pluto.tv/channels/6ad9ddefad2a7ff10b4e72c8/colorLogoPNG_1792663079896.png" group-title="Sitcoms + Comedy" tvg-chno="80",TV TOTAL
-https://jmp2.uk/6ad9ddefad2a7ff10b4e72c8
-
 #EXTINF:-1 tvg-id="622f6e1e2792150007e0b2ff" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="Sitcoms + Comedy" tvg-chno="80",Alle hassen Chris
 https://jmp2.uk/622f6e1e2792150007e0b2ff
+
+#EXTINF:-1 tvg-id="6ad9ddefad2a7ff10b4e72c8" tvg-logo="https://images.pluto.tv/channels/6ad9ddefad2a7ff10b4e72c8/colorLogoPNG_1792663079896.png" group-title="Sitcoms + Comedy" tvg-chno="80",TV TOTAL
+https://jmp2.uk/6ad9ddefad2a7ff10b4e72c8
 
 #EXTINF:-1 tvg-id="622f6faf65be650007f57aab" tvg-logo="https://images.pluto.tv/channels/622f6faf65be650007f57aab/colorLogoPNG.png" group-title="Sitcoms + Comedy" tvg-chno="81",Hausmeister Krause
 https://jmp2.uk/622f6faf65be650007f57aab
@@ -3515,10 +3515,13 @@ https://jmp2.uk/5cffcf5686dfe15595fb3f56
 #EXTINF:-1 tvg-id="5caf325764025859afdd6c4d" tvg-logo="https://images.pluto.tv/channels/5caf325764025859afdd6c4d/colorLogoPNG_1797847842587.png" group-title="Reality" tvg-chno="154",MTV Pluto TV
 https://jmp2.uk/5caf325764025859afdd6c4d
 
-#EXTINF:-1 tvg-id="5caf330ea5068259a32320fd" tvg-logo="https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG_1783598886471.png" group-title="Reality" tvg-chno="155",MTV Ink Master
+#EXTINF:-1 tvg-id="66179238aec9680008126263" tvg-logo="https://images.pluto.tv/channels/66179238aec9680008126263/colorLogoPNG_1798043326650.png" group-title="Reality" tvg-chno="155",MTV Germany
+https://jmp2.uk/66179238aec9680008126263
+
+#EXTINF:-1 tvg-id="5caf330ea5068259a32320fd" tvg-logo="https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG_1783598886471.png" group-title="Reality" tvg-chno="156",MTV Ink Master
 https://jmp2.uk/5caf330ea5068259a32320fd
 
-#EXTINF:-1 tvg-id="5f9847fd513250000728a9a5" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="Reality" tvg-chno="156",MTV Ridiculousness
+#EXTINF:-1 tvg-id="5f9847fd513250000728a9a5" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="Reality" tvg-chno="157",MTV Ridiculousness
 https://jmp2.uk/5f9847fd513250000728a9a5
 
 #EXTINF:-1 tvg-id="6ae0d2d16cf9bbab9965faf8" tvg-logo="https://images.pluto.tv/channels/6ae0d2d16cf9bbab9965faf8/colorLogoPNG_1794572902370.png" group-title="Serien-Marathon" tvg-chno="170",Jane the Virgin
