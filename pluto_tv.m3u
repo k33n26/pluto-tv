@@ -86,11 +86,11 @@ https://jmp2.uk/5f4d863b98b41000076cd061
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Movies" tvg-chno="240",Flicks of Fury
 https://jmp2.uk/58e55b14ad8e9c364d55f717
 
-#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1797962086987.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
-https://jmp2.uk/63335df531a7590007c226b9
-
 #EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Movies" tvg-chno="250",Pluto TV Cult Films
 https://jmp2.uk/5c665db3e6c01b72c4977bc2
+
+#EXTINF:-1 tvg-id="63335df531a7590007c226b9" tvg-logo="https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1797962086987.png" group-title="Entertainment" tvg-chno="250",Pluto TV Christmas
+https://jmp2.uk/63335df531a7590007c226b9
 
 #EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Season's Greetings" tvg-chno="252",Pluto TV Mistletoe
 https://jmp2.uk/5d9ccd538661290009ecbdb7
@@ -695,68 +695,59 @@ https://jmp2.uk/5dc0c78281eddb0009a02d5e
 #EXTINF:-1 tvg-id="5873fc21cad696fb37aa9054" tvg-logo="https://images.pluto.tv/channels/5873fc21cad696fb37aa9054/colorLogoPNG.png" group-title="Entertainment" tvg-chno="2190",Live Music
 https://jmp2.uk/5873fc21cad696fb37aa9054
 
-#EXTINF:-1 tvg-id="643f035d5a0cd50008361534" tvg-logo="https://images.pluto.tv/channels/643f035d5a0cd50008361534/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2250",The Price Is Right
-https://jmp2.uk/643f035d5a0cd50008361534
+#EXTINF:-1 tvg-id="60f760bbdf090700075d7bfe" tvg-logo="https://images.pluto.tv/channels/60f760bbdf090700075d7bfe/colorLogoPNG_1789593965816.png" group-title="Daytime + Game Shows" tvg-chno="2300",Best of Dr. Phil
+https://jmp2.uk/60f760bbdf090700075d7bfe
 
-#EXTINF:-1 tvg-id="5f7791b8372da90007fd45e6" tvg-logo="https://images.pluto.tv/channels/5f7791b8372da90007fd45e6/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2260",The Price Is Right: The Barker Era
-https://jmp2.uk/5f7791b8372da90007fd45e6
+#EXTINF:-1 tvg-id="68757effdf333e336be1e49f" tvg-logo="https://images.pluto.tv/channels/68757effdf333e336be1e49f/colorLogoPNG_1754963877109.png" group-title="Daytime + Game Shows" tvg-chno="2305",Tony Robbins Network
+https://jmp2.uk/68757effdf333e336be1e49f
 
-#EXTINF:-1 tvg-id="6267352efcf21c0007c76642" tvg-logo="https://images.pluto.tv/channels/6267352efcf21c0007c76642/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2270",Let's Make A Deal
-https://jmp2.uk/6267352efcf21c0007c76642
+#EXTINF:-1 tvg-id="687ff00ff6bc08130f16ab81" tvg-logo="https://images.pluto.tv/channels/687ff00ff6bc08130f16ab81/colorLogoPNG_1755074273752.png" group-title="Daytime + Game Shows" tvg-chno="2310",Beyond the Gates
+https://jmp2.uk/687ff00ff6bc08130f16ab81
 
-#EXTINF:-1 tvg-id="672e4d915534bb0008c50168" tvg-logo="https://images.pluto.tv/channels/672e4d915534bb0008c50168/colorLogoPNG_1732662454856.png" group-title="Daytime + Game Shows" tvg-chno="2290",Family Feud
-https://jmp2.uk/672e4d915534bb0008c50168
-
-#EXTINF:-1 tvg-id="643f03b9d8436e0008edf021" tvg-logo="https://images.pluto.tv/channels/643f03b9d8436e0008edf021/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2300",Family Feud Classic
-https://jmp2.uk/643f03b9d8436e0008edf021
-
-#EXTINF:-1 tvg-id="649ddbfb6f29ec000874ca9e" tvg-logo="https://images.pluto.tv/channels/649ddbfb6f29ec000874ca9e/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2320",Supermarket Sweep
-https://jmp2.uk/649ddbfb6f29ec000874ca9e
+#EXTINF:-1 tvg-id="5aec96ec5126c2157123c657" tvg-logo="https://images.pluto.tv/channels/5aec96ec5126c2157123c657/colorLogoPNG_1797972771188.png" group-title="Daytime + Game Shows" tvg-chno="2325",Nosey
+https://jmp2.uk/5aec96ec5126c2157123c657
 
 #EXTINF:-1 tvg-id="5e9debf8c881310007d7bde1" tvg-logo="https://images.pluto.tv/channels/5e9debf8c881310007d7bde1/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2330",Deal or No Deal
 https://jmp2.uk/5e9debf8c881310007d7bde1
 
-#EXTINF:-1 tvg-id="5812bfbe4ced4f7b601b12e6" tvg-logo="https://images.pluto.tv/channels/5812bfbe4ced4f7b601b12e6/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2340",BUZZR
-https://jmp2.uk/5812bfbe4ced4f7b601b12e6
+#EXTINF:-1 tvg-id="634ee8f95aa9870007248333" tvg-logo="https://images.pluto.tv/channels/634ee8f95aa9870007248333/colorLogoPNG_1797973220703.png" group-title="Daytime + Game Shows" tvg-chno="2330",Confess by Nosey
+https://jmp2.uk/634ee8f95aa9870007248333
 
-#EXTINF:-1 tvg-id="6036e7c385749f00075dbd3b" tvg-logo="https://images.pluto.tv/channels/6036e7c385749f00075dbd3b/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2350",Pluto TV Game Shows
-https://jmp2.uk/6036e7c385749f00075dbd3b
+#EXTINF:-1 tvg-id="5e9decb953e157000752321c" tvg-logo="https://images.pluto.tv/channels/5e9decb953e157000752321c/colorLogoPNG_1797972676245.png" group-title="Daytime + Game Shows" tvg-chno="2335",Judge Nosey
+https://jmp2.uk/5e9decb953e157000752321c
+
+#EXTINF:-1 tvg-id="6283d51144ad8f0007fa382d" tvg-logo="https://images.pluto.tv/channels/6283d51144ad8f0007fa382d/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2340",The Judge Judy Channel
+https://jmp2.uk/6283d51144ad8f0007fa382d
+
+#EXTINF:-1 tvg-id="6036e6e7ac69c400072afca2" tvg-logo="https://images.pluto.tv/channels/6036e6e7ac69c400072afca2/colorLogoPNG_1731835667408.png" group-title="Daytime + Game Shows" tvg-chno="2345",Hot Bench
+https://jmp2.uk/6036e6e7ac69c400072afca2
+
+#EXTINF:-1 tvg-id="643f035d5a0cd50008361534" tvg-logo="https://images.pluto.tv/channels/643f035d5a0cd50008361534/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2350",The Price Is Right
+https://jmp2.uk/643f035d5a0cd50008361534
+
+#EXTINF:-1 tvg-id="5f7791b8372da90007fd45e6" tvg-logo="https://images.pluto.tv/channels/5f7791b8372da90007fd45e6/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2355",The Price Is Right: The Barker Era
+https://jmp2.uk/5f7791b8372da90007fd45e6
+
+#EXTINF:-1 tvg-id="6267352efcf21c0007c76642" tvg-logo="https://images.pluto.tv/channels/6267352efcf21c0007c76642/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2360",Let's Make A Deal
+https://jmp2.uk/6267352efcf21c0007c76642
+
+#EXTINF:-1 tvg-id="672e4d915534bb0008c50168" tvg-logo="https://images.pluto.tv/channels/672e4d915534bb0008c50168/colorLogoPNG_1732662454856.png" group-title="Daytime + Game Shows" tvg-chno="2365",Family Feud
+https://jmp2.uk/672e4d915534bb0008c50168
+
+#EXTINF:-1 tvg-id="643f03b9d8436e0008edf021" tvg-logo="https://images.pluto.tv/channels/643f03b9d8436e0008edf021/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2370",Family Feud Classic
+https://jmp2.uk/643f03b9d8436e0008edf021
 
 #EXTINF:-1 tvg-id="5e54187aae660e00093561d6" tvg-logo="https://images.pluto.tv/channels/5e54187aae660e00093561d6/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2370",Game Show Central
 https://jmp2.uk/5e54187aae660e00093561d6
 
-#EXTINF:-1 tvg-id="60f760bbdf090700075d7bfe" tvg-logo="https://images.pluto.tv/channels/60f760bbdf090700075d7bfe/colorLogoPNG_1789593965816.png" group-title="Daytime + Game Shows" tvg-chno="2430",Best of Dr. Phil
-https://jmp2.uk/60f760bbdf090700075d7bfe
+#EXTINF:-1 tvg-id="649ddbfb6f29ec000874ca9e" tvg-logo="https://images.pluto.tv/channels/649ddbfb6f29ec000874ca9e/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2375",Supermarket Sweep
+https://jmp2.uk/649ddbfb6f29ec000874ca9e
 
-#EXTINF:-1 tvg-id="68757effdf333e336be1e49f" tvg-logo="https://images.pluto.tv/channels/68757effdf333e336be1e49f/colorLogoPNG_1754963877109.png" group-title="Daytime + Game Shows" tvg-chno="2432",Tony Robbins Network
-https://jmp2.uk/68757effdf333e336be1e49f
+#EXTINF:-1 tvg-id="5812bfbe4ced4f7b601b12e6" tvg-logo="https://images.pluto.tv/channels/5812bfbe4ced4f7b601b12e6/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2385",BUZZR
+https://jmp2.uk/5812bfbe4ced4f7b601b12e6
 
-#EXTINF:-1 tvg-id="687ff00ff6bc08130f16ab81" tvg-logo="https://images.pluto.tv/channels/687ff00ff6bc08130f16ab81/colorLogoPNG_1755074273752.png" group-title="Daytime + Game Shows" tvg-chno="2435",Beyond the Gates
-https://jmp2.uk/687ff00ff6bc08130f16ab81
-
-#EXTINF:-1 tvg-id="5aec96ec5126c2157123c657" tvg-logo="https://images.pluto.tv/channels/5aec96ec5126c2157123c657/colorLogoPNG_1797972771188.png" group-title="Daytime + Game Shows" tvg-chno="2440",Nosey
-https://jmp2.uk/5aec96ec5126c2157123c657
-
-#EXTINF:-1 tvg-id="634ee8f95aa9870007248333" tvg-logo="https://images.pluto.tv/channels/634ee8f95aa9870007248333/colorLogoPNG_1797973220703.png" group-title="Daytime + Game Shows" tvg-chno="2450",Confess by Nosey
-https://jmp2.uk/634ee8f95aa9870007248333
-
-#EXTINF:-1 tvg-id="5e9decb953e157000752321c" tvg-logo="https://images.pluto.tv/channels/5e9decb953e157000752321c/colorLogoPNG_1797972676245.png" group-title="Daytime + Game Shows" tvg-chno="2460",Judge Nosey
-https://jmp2.uk/5e9decb953e157000752321c
-
-#EXTINF:-1 tvg-id="6283d51144ad8f0007fa382d" tvg-logo="https://images.pluto.tv/channels/6283d51144ad8f0007fa382d/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2470",The Judge Judy Channel
-https://jmp2.uk/6283d51144ad8f0007fa382d
-
-#EXTINF:-1 tvg-id="6036e6e7ac69c400072afca2" tvg-logo="https://images.pluto.tv/channels/6036e6e7ac69c400072afca2/colorLogoPNG_1731835667408.png" group-title="Daytime + Game Shows" tvg-chno="2480",Hot Bench
-https://jmp2.uk/6036e6e7ac69c400072afca2
-
-#EXTINF:-1 tvg-id="5bdcdf1e851dd5632e2c11d1" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2500",QVC
-https://jmp2.uk/5bdcdf1e851dd5632e2c11d1
-
-#EXTINF:-1 tvg-id="67817323dd7846fe546940dd" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2505",QVC2
-https://jmp2.uk/67817323dd7846fe546940dd
-
-#EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Daytime + Game Shows" tvg-chno="2510",HSN
-https://jmp2.uk/5f8a02476b72230007e62b7d
+#EXTINF:-1 tvg-id="6036e7c385749f00075dbd3b" tvg-logo="https://images.pluto.tv/channels/6036e7c385749f00075dbd3b/colorLogoPNG.png" group-title="Daytime + Game Shows" tvg-chno="2395",Pluto TV Game Shows
+https://jmp2.uk/6036e7c385749f00075dbd3b
 
 #EXTINF:-1 tvg-id="68ee9a999938143525bfc385" tvg-logo="https://images.pluto.tv/channels/68ee9a999938143525bfc385/colorLogoPNG_1760999630595.png" group-title="Daytime + Game Shows" tvg-chno="2512",Shop LC
 https://jmp2.uk/68ee9a999938143525bfc385
@@ -956,11 +947,11 @@ https://jmp2.uk/5d51e791b7dba3b2ae990ab2
 #EXTINF:-1 tvg-id="66df8aa7abec540008ca8cb6" tvg-logo="https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3330",Homeful
 https://jmp2.uk/66df8aa7abec540008ca8cb6
 
-#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Home + Food" tvg-chno="3340",Beach Day
-https://jmp2.uk/68bb162bb3900870ec364cbe
-
 #EXTINF:-1 tvg-id="66e0b265dd2d690008c5496b" tvg-logo="https://images.pluto.tv/channels/66e0b265dd2d690008c5496b/colorLogoPNG_1793200524996.png" group-title="Season's Greetings" tvg-chno="3340",Places & Spaces
 https://jmp2.uk/66e0b265dd2d690008c5496b
+
+#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Home + Food" tvg-chno="3340",Beach Day
+https://jmp2.uk/68bb162bb3900870ec364cbe
 
 #EXTINF:-1 tvg-id="656542ae4261ca00082154a8" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png" group-title="Home + Food" tvg-chno="3360",Ultimate Builds
 https://jmp2.uk/656542ae4261ca00082154a8
